@@ -1,0 +1,6 @@
+{
+  "name": "Facebook URL Cleaner",
+  "description": "Smart Facebook login redirect to direct profile and business page URL converter with bulk processing, Room history, statistics, and Dark Cosmic Neon UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
